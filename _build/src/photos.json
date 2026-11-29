@@ -1783,31 +1783,6 @@
 "gt":"2026-10-29",
 "gs":"https://blossomsbrighton.co.uk/"
 },
-"blue-check":{
-"x":1,
-"g":[
-{
-"f":"img/ph/blue-check-2.webp",
-"src":"https://static.wixstatic.com/media/604fae_b354e3df4ecb4b56a59bbfef5855b6ee~mv2.jpg/v1/fit/w_1200,h_1200,q_85/604fae_b354e3df4ecb4b56a59bbfef5855b6ee~mv2.jpg",
-"by":"bluecheck.co.uk",
-"page":"https://www.bluecheck.co.uk/"
-},
-{
-"f":"img/ph/blue-check-3.webp",
-"src":"https://static.wixstatic.com/media/604fae_a6e795f8b6604a709d3dd58633bedfb9~mv2.jpg/v1/fit/w_1200,h_1200,q_85/604fae_a6e795f8b6604a709d3dd58633bedfb9~mv2.jpg",
-"by":"bluecheck.co.uk",
-"page":"https://www.bluecheck.co.uk/"
-},
-{
-"f":"img/ph/blue-check-4.webp",
-"src":"https://static.wixstatic.com/media/604fae_03ef9f337e0044498987577276251c1c~mv2.jpg/v1/fit/w_1200,h_1200,q_85/604fae_03ef9f337e0044498987577276251c1c~mv2.jpg",
-"by":"bluecheck.co.uk",
-"page":"https://www.bluecheck.co.uk/"
-}
-],
-"gt":"2026-10-29",
-"gs":"https://www.bluecheck.co.uk/"
-},
 "blue-jasmine-wine-tapas-a-southampton":{
 "x":1,
 "g":[
@@ -1863,19 +1838,6 @@
 ],
 "gt":"2026-10-29",
 "gs":"https://www.bovinerestaurant.com/"
-},
-"bobo-social-ealing":{
-"x":1,
-"g":[
-{
-"f":"img/ph/bobo-social-ealing-2.webp",
-"src":"https://boboealing.com/wp-content/uploads/slider/cache/8e0df4cbcb58303b2c458e0805fb2cee/eggshol.jpg",
-"by":"boboealing.com",
-"page":"https://boboealing.com/"
-}
-],
-"gt":"2026-10-29",
-"gs":"https://boboealing.com/"
 },
 "bobochacha-tooting":{
 "x":1,
@@ -2419,19 +2381,6 @@
 ],
 "gt":"2026-10-29",
 "gs":"https://www.casa-linda.co.uk/"
-},
-"casanova-cardiff":{
-"x":1,
-"g":[
-{
-"f":"img/ph/casanova-cardiff-2.webp",
-"src":"https://casanovacardiff.uk/wp-content/uploads/2025/02/risotto.jpg",
-"by":"casanovacardiff.uk",
-"page":"https://casanovacardiff.uk/"
-}
-],
-"gt":"2026-10-29",
-"gs":"https://casanovacardiff.uk/"
 },
 "cases-wine-bar-brighton":{
 "x":1,
@@ -17681,7 +17630,7 @@
 "f":"img/ph/mich-behind-london.webp",
 "from":"card",
 "sig":"3ea1d39a58",
-"t":"2026-11-28",
+"t":"2026-11-29",
 "none":"too small 147x98",
 "from_tried":true,
 "wd":false
@@ -19540,7 +19489,7 @@
 "f":"img/ph/mich-fordwich-arms-fordwich.webp",
 "from":"card",
 "sig":"d964a80803",
-"t":"2026-11-28",
+"t":"2026-11-29",
 "none":"odd shape 1920x517",
 "from_tried":true,
 "wd":false
@@ -26447,7 +26396,7 @@
 "f":"img/ph/mich-tropea-birmingham.webp",
 "from":"card",
 "sig":"e3ce955319",
-"t":"2026-11-28",
+"t":"2026-11-29",
 "none":"picked photo: too few colours (logo or graphic)",
 "from_tried":true,
 "wd":false
@@ -26464,7 +26413,7 @@
 "f":"img/ph/mich-ugly-butterfly-by-adam-handling-newquay.webp",
 "from":"card",
 "sig":"c0b9245f91",
-"t":"2026-11-28",
+"t":"2026-11-29",
 "none":"picked photo: mostly blank",
 "from_tried":true,
 "wd":false
