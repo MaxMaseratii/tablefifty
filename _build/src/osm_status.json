@@ -1,8 +1,8 @@
 {
- "date": "2026-12-02",
- "squares_done_today": 9,
+ "date": "2026-12-03",
+ "squares_done_today": 12,
  "squares_failed": 5,
- "squares_left": 56,
+ "squares_left": 47,
  "matched_total": 578,
  "last_error": "overpass.kumi.systems: curl: (28) Operation timed out after 100000 milliseconds with 0 bytes received "
 }
