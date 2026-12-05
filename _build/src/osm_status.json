@@ -1,8 +1,8 @@
 {
- "date": "2026-12-04",
- "squares_done_today": 22,
- "squares_failed": 12,
- "squares_left": 28,
- "matched_total": 588,
- "last_error": "overpass.private.coffee: runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
+ "date": "2026-12-05",
+ "squares_done_today": 19,
+ "squares_failed": 17,
+ "squares_left": 17,
+ "matched_total": 599,
+ "last_error": "overpass.kumi.systems: runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
 }
